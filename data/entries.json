@@ -468,7 +468,7 @@
       "category": "inference-platforms",
       "summary": "Single API for hundreds of models with automatic failover and unified billing.",
       "why_it_matters": "This is a managed API gateway for abstracting multiple model providers, simplifying provider switching, A/B testing, and automatic failover. Its unified billing is a key differentiator from direct API integrations or self-hosted proxies like OmniRoute.",
-      "last_verified": "2026-10-16",
+      "last_verified": "2026-11-29",
       "source": "seed",
       "added": "2026-04-27",
       "refined": "2026-09-12"
@@ -1068,7 +1068,7 @@
       "category": "ai-video",
       "summary": "Luma Dream Machine generates realistic, high-quality videos from text or image prompts, with capabilities like cinematic camera movements.",
       "why_it_matters": "It offers native 1080p output and a Draft Mode for previewing low-resolution shots, which helps creators iterate efficiently and save resources.",
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-11-29",
       "source": "curator:2026-06-01-0733",
       "added": "2026-06-01"
     },
@@ -1620,11 +1620,11 @@
     {
       "id": "heard",
       "name": "Heard",
-      "url": "https://heard.dev/",
+      "url": "https://heardlabs.ai/parrot",
       "category": "voice-audio",
       "summary": "Heard is a macOS voice layer that provides intelligent audio summaries of agentic workflow output from tools like Claude Code and Cursor.",
       "why_it_matters": "It allows developers to monitor parallel coding agents through audio, providing project-level summaries without needing constant visual attention, unlike traditional terminal outputs.",
-      "last_verified": "2026-10-15",
+      "last_verified": "2026-11-29",
       "source": "curator:2026-07-26-0650",
       "added": "2026-07-26"
     },
