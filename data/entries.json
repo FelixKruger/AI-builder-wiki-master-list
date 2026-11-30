@@ -480,7 +480,7 @@
       "category": "agent-frameworks",
       "summary": "Anthropic's official SDK for building agents that share Claude Code's runtime — tools, MCP, hooks, subagents.",
       "why_it_matters": "This is the supported path if your product requires Claude Code's agent harness. It provides tight integration with Claude's ecosystem, unlike general frameworks such as LangGraph, reducing custom integration work.",
-      "last_verified": "2026-10-16",
+      "last_verified": "2026-11-30",
       "source": "seed",
       "added": "2026-04-27",
       "refined": "2026-10-16"
@@ -492,7 +492,7 @@
       "category": "agent-frameworks",
       "summary": "LangGraph is a LangChain library for building stateful agent workflows with an explicit graph model.",
       "why_it_matters": "This is for agents requiring complex, non-linear execution with explicit state management. Its graph model enables precise control over branching logic, checkpointing, and human-in-the-loop steps, which simpler, sequential agent frameworks do not provide.",
-      "last_verified": "2026-10-16",
+      "last_verified": "2026-11-30",
       "source": "seed",
       "added": "2026-04-27",
       "refined": "2026-08-24"
@@ -504,7 +504,7 @@
       "category": "agent-frameworks",
       "summary": "TypeScript-first agent framework with workflows, memory, evaluation, and a local dev playground.",
       "why_it_matters": "For teams already committed to a Node.js/TypeScript stack, Mastra provides a more cohesive agent development environment than general frameworks like LlamaIndex TS or platform-specific options such as Google ADK. Its integrated evaluation tools simplify iteration compared to custom setups.",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-11-30",
       "source": "seed",
       "added": "2026-04-27",
       "refined": "2026-08-28"
