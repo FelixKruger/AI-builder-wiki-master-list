@@ -1079,7 +1079,7 @@
       "category": "agent-memory",
       "summary": "CoreMem allows users to build and share portable collections of context, or 'mems,' with any AI agent via URL, extensions, or the Model Context Protocol.",
       "why_it_matters": "It provides a persistent and shareable memory layer, solving the problem of AI agents losing context across different sessions or when switching between various tools. This is crucial for building reliable and consistent agentic workflows.",
-      "last_verified": "2026-10-18",
+      "last_verified": "2026-12-01",
       "source": "curator:2026-06-02-0728",
       "added": "2026-06-02"
     },
@@ -1635,7 +1635,7 @@
       "category": "multi-agent-coding",
       "summary": "AgentENV is a distributed platform for running and scaling agent environments, enabling the deployment of AI agents across various systems.",
       "why_it_matters": "It provides infrastructure for large-scale agent operations, addressing the challenge of deploying and managing multiple AI agents in complex, distributed settings.",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-01",
       "source": "curator:2026-07-28-0646",
       "added": "2026-07-28"
     },
@@ -1646,7 +1646,7 @@
       "category": "ai-coding",
       "summary": "Alibaba Open-Code-Review is a hybrid architecture tool combining deterministic pipelines with an LLM agent for precise code review comments.",
       "why_it_matters": "It enhances code quality and security by integrating AI-driven analysis with fine-tuned rulesets, offering an advanced solution beyond basic AI coding assistants.",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-01",
       "source": "curator:2026-07-28-0646",
       "added": "2026-07-28"
     },
