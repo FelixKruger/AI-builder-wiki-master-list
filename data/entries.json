@@ -1289,7 +1289,7 @@
       "category": "agent-frameworks",
       "summary": "Eve is an open-source TypeScript framework for building, deploying, and operating durable AI agents with a filesystem-first architecture.",
       "why_it_matters": "It offers a streamlined, Vercel-native approach to agent development, simplifying deployment and integrating core capabilities through a file-based structure, distinguishing it from general-purpose frameworks.",
-      "last_verified": "2026-10-18",
+      "last_verified": "2026-12-02",
       "source": "curator:2026-06-27-0657",
       "added": "2026-06-27"
     },
@@ -1926,7 +1926,7 @@
       "category": "mcp-tools",
       "summary": "This GitHub repository provides a library of 163 pre-built research skills for AI agents, covering scientific domains like biology, chemistry, and medicine.",
       "why_it_matters": "It offers a standardized and reusable collection of tools for agents in scientific research, addressing the need for specialized capabilities beyond general-purpose agent frameworks like LangGraph.",
-      "last_verified": "2026-10-18",
+      "last_verified": "2026-12-02",
       "source": "curator:2026-09-01-1034",
       "added": "2026-09-01"
     },
@@ -2114,7 +2114,7 @@
       "category": "ai-video",
       "summary": "Spira Maxima is an AI social media agent that generates, schedules, and publishes short-form videos and images from scripts using viral templates.",
       "why_it_matters": "It automates the entire social media content pipeline, from creation to scheduling, posting, and performance analysis, offering a comprehensive solution beyond single-task video generators.",
-      "last_verified": "2026-10-18",
+      "last_verified": "2026-12-02",
       "source": "curator:2026-10-18-0958",
       "added": "2026-10-18"
     },
