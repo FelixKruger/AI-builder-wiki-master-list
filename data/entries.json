@@ -988,12 +988,12 @@
       "name": "Open Design",
       "url": "https://github.com/nexu-io/open-design",
       "category": "ai-design-skills",
-      "summary": "Open Design is a local-first, open-source tool for generating prototypes and media.",
-      "why_it_matters": "Use this over Claude Design if local execution and open-source control are non-negotiable for design generation.",
+      "summary": "Open Design is a local-first, open-source tool for generating UI prototypes and media.",
+      "why_it_matters": "Use this over the Claude Design System Prompt when you need air-gapped local execution and full ownership of the source code without third-party API dependencies.",
       "last_verified": "2026-11-17",
       "source": "curator:2026-05-26-0703",
       "added": "2026-05-26",
-      "refined": "2026-10-22"
+      "refined": "2026-12-03"
     },
     {
       "id": "google-antigravity",
