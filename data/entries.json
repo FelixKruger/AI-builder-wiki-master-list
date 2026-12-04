@@ -1723,11 +1723,12 @@
       "name": "TencentDB Agent Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
       "category": "agent-memory",
-      "summary": "TencentDB Agent Memory is a team-level memory hub that transforms conversations, documents, and code into reusable memory assets for AI agents.",
-      "why_it_matters": "It offers a structured approach to shared agent memory across teams and frameworks, distinguishing itself from single-agent memory solutions.",
+      "summary": "TencentDB-backed memory hub that ingests conversations, documents, and code to provision shared state across multi-agent systems.",
+      "why_it_matters": "Pick this over Mem0 when your team is already standardized on TencentDB infrastructure and needs a relational backend for agent state rather than a managed SaaS or vector-only store.",
       "last_verified": "2026-10-25",
       "source": "curator:2026-08-03-0659",
-      "added": "2026-08-03"
+      "added": "2026-08-03",
+      "refined": "2026-12-04"
     },
     {
       "id": "cloudflare-computer",
