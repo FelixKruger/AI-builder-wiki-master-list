@@ -706,11 +706,12 @@
       "name": "Conductor",
       "url": "https://www.conductor.build/",
       "category": "multi-agent-coding",
-      "summary": "Mac app that runs a fleet of Claude Code and Codex agents in parallel git worktrees, then helps you review and merge their work.",
-      "why_it_matters": "Single-machine multi-agent orchestration with native macOS UX. The 'one developer, many parallel agents' workflow distilled into a desktop app.",
+      "summary": "Native macOS app that runs parallel Claude Code agents inside isolated git worktrees.",
+      "why_it_matters": "Pick this over terminal runners like Paseo if you want a graphical interface for managing merge conflicts across parallel agent branches. It loses out to programmatic libraries like Sandcastle if you need headless automation.",
       "last_verified": "2026-10-24",
       "source": "human:felix",
-      "added": "2026-05-11"
+      "added": "2026-05-11",
+      "refined": "2026-12-06"
     },
     {
       "id": "paseo",
