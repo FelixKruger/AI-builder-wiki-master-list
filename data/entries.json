@@ -683,7 +683,7 @@
       "category": "evals",
       "summary": "Open benchmark and leaderboard for deep-research agents (Claude, OpenAI, Gemini, and OSS) — hosted by muset-ai on Hugging Face Spaces.",
       "why_it_matters": "This is not an evaluation framework for your own agents, unlike DeepEval or Braintrust. Use it to compare the performance of existing, public deep-research agents when selecting an API or open-source model.",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-12-07",
       "source": "human:felix",
       "added": "2026-05-11",
       "refined": "2026-10-06"
@@ -695,7 +695,7 @@
       "category": "ai-coding",
       "summary": "A high-performance, Rust-native code editor featuring built-in agentic editing and real-time collaboration.",
       "why_it_matters": "Pick this over Cursor if you are on Apple Silicon and refuse to run an Electron-based editor. It trades extension ecosystem maturity for raw frame-rate performance.",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-12-07",
       "source": "human:felix",
       "added": "2026-05-11",
       "refined": "2026-12-05"
@@ -923,7 +923,7 @@
       "category": "evals",
       "summary": "Helicone provides logging, monitoring, and debugging for large language model applications to help builders understand and optimize their AI usage.",
       "why_it_matters": "It offers detailed insights into LLM calls, including latency and cost, providing a more focused observability solution than broader eval platforms.",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-12-07",
       "source": "curator:2026-05-19-0853",
       "added": "2026-05-19"
     },
