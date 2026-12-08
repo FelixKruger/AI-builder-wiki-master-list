@@ -1302,7 +1302,7 @@
       "category": "agent-memory",
       "summary": "Open Knowledge Format (OKF) is an open, vendor-neutral specification from Google Cloud that formalizes organizational knowledge as markdown files with YAML frontmatter for AI agents and humans.",
       "why_it_matters": "OKF provides a standardized, interoperable way for AI agents to access curated knowledge, unlike fragmented existing systems, and supports version-controlled, human-readable context.",
-      "last_verified": "2026-10-25",
+      "last_verified": "2026-12-08",
       "source": "curator:2026-07-01-0721",
       "added": "2026-07-01"
     },
@@ -1727,7 +1727,7 @@
       "category": "agent-memory",
       "summary": "TencentDB-backed memory hub that ingests conversations, documents, and code to provision shared state across multi-agent systems.",
       "why_it_matters": "Pick this over Mem0 when your team is already standardized on TencentDB infrastructure and needs a relational backend for agent state rather than a managed SaaS or vector-only store.",
-      "last_verified": "2026-10-25",
+      "last_verified": "2026-12-08",
       "source": "curator:2026-08-03-0659",
       "added": "2026-08-03",
       "refined": "2026-12-04"
@@ -1962,7 +1962,7 @@
       "category": "ai-design-skills",
       "summary": "Google Pics is a new AI tool for creating and editing images directly within Google Workspace using text prompts.",
       "why_it_matters": "This tool provides prompt-based image generation and refinement integrated into productivity applications, offering an AI-first approach to design.",
-      "last_verified": "2026-10-25",
+      "last_verified": "2026-12-08",
       "source": "curator:2026-09-08-1007",
       "added": "2026-09-08"
     },
