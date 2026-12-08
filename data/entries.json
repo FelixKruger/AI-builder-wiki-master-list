@@ -856,11 +856,12 @@
       "name": "Groq",
       "url": "https://groq.com/",
       "category": "inference-platforms",
-      "summary": "Inference provider with custom LPU silicon — open-weight model hosting at order-of-magnitude lower latency than GPU-based APIs.",
-      "why_it_matters": "When your agent loop is bottlenecked on per-call latency (not raw quality), Groq is the swap. Llama, Qwen, DeepSeek, and Whisper all available.",
+      "summary": "Custom LPU silicon provider hosting open-weight models at lower latency than standard GPU APIs.",
+      "why_it_matters": "Pick Groq over Together AI or vLLM when your multi-step agent loop is strictly bounded by per-call inference latency rather than throughput. It loses on model variety and context length limits, but wins on raw time-to-first-token for supported open weights.",
       "last_verified": "2026-11-03",
       "source": "human:felix",
-      "added": "2026-05-11"
+      "added": "2026-05-11",
+      "refined": "2026-12-08"
     },
     {
       "id": "together-ai",
