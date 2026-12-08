@@ -822,11 +822,12 @@
       "name": "DeepSeek",
       "url": "https://www.deepseek.com/",
       "category": "open-weights",
-      "summary": "Chinese AI lab shipping open-weight LLMs (R1, V3, V4-preview, Coder V2) with strong reasoning and aggressive pricing.",
-      "why_it_matters": "When Claude or GPT's API bill bites, DeepSeek is the open-weight escape hatch with competitive reasoning. Frequently profiled by The AI Search.",
+      "summary": "Chinese AI lab providing open-weight reasoning and general-purpose mixture-of-experts LLMs.",
+      "why_it_matters": "Pick DeepSeek over Qwen when you need maximum token economy for inference-heavy reasoning pipelines without dropping to smaller parameter tiers.",
       "last_verified": "2026-11-02",
       "source": "human:felix+youtube:theAIsearch",
-      "added": "2026-05-11"
+      "added": "2026-05-11",
+      "refined": "2026-12-08"
     },
     {
       "id": "qwen",
