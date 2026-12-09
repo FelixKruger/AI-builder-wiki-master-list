@@ -822,12 +822,12 @@
       "name": "DeepSeek",
       "url": "https://www.deepseek.com/",
       "category": "open-weights",
-      "summary": "Chinese AI lab providing open-weight reasoning and general-purpose mixture-of-experts LLMs.",
-      "why_it_matters": "Pick DeepSeek over Qwen when you need maximum token economy for inference-heavy reasoning pipelines without dropping to smaller parameter tiers.",
+      "summary": "Chinese AI lab providing open-weight mixture-of-experts reasoning models.",
+      "why_it_matters": "Pick DeepSeek over Qwen when your inference budget requires high-throughput mixture-of-experts routing without stepping down to smaller parameter tiers.",
       "last_verified": "2026-11-02",
       "source": "human:felix+youtube:theAIsearch",
       "added": "2026-05-11",
-      "refined": "2026-12-08"
+      "refined": "2026-12-09"
     },
     {
       "id": "qwen",
