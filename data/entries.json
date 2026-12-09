@@ -1069,11 +1069,12 @@
       "name": "Luma Dream Machine",
       "url": "https://lumalabs.ai/app",
       "category": "ai-video",
-      "summary": "Luma Dream Machine generates realistic, high-quality videos from text or image prompts, with capabilities like cinematic camera movements.",
-      "why_it_matters": "It offers native 1080p output and a Draft Mode for previewing low-resolution shots, which helps creators iterate efficiently and save resources.",
+      "summary": "Text-to-video and image-to-video generation model focused on cinematic motion control.",
+      "why_it_matters": "Pick this over PixVerse when you need native 1080p output and a draft mode to iterate on camera trajectories before committing to full-res generation.",
       "last_verified": "2026-11-29",
       "source": "curator:2026-06-01-0733",
-      "added": "2026-06-01"
+      "added": "2026-06-01",
+      "refined": "2026-12-09"
     },
     {
       "id": "coremem",
