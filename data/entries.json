@@ -731,7 +731,7 @@
       "category": "multi-agent-coding",
       "summary": "TypeScript library by Matt Pocock for orchestrating AI coding agents in isolated sandboxes — one function call handles lifecycle and branch merging.",
       "why_it_matters": "Sandcastle removes boilerplate for managing isolated execution environments and Git branch merging when AI agents write code. Other multi-agent frameworks require you to build this code integration lifecycle yourself.",
-      "last_verified": "2026-10-27",
+      "last_verified": "2026-12-09",
       "source": "human:felix",
       "added": "2026-05-11",
       "refined": "2026-09-14"
@@ -947,7 +947,7 @@
       "category": "multi-agent-coding",
       "summary": "The Microsoft Agent Framework is an open, multi-language framework for building and orchestrating production-grade AI agents and multi-agent workflows.",
       "why_it_matters": "It provides a consistent foundation for agent systems across Python and .NET, supporting various LLM ecosystems for developers taking agents from prototype to production.",
-      "last_verified": "2026-10-27",
+      "last_verified": "2026-12-09",
       "source": "curator:2026-05-20-0848",
       "added": "2026-05-20"
     },
@@ -2129,7 +2129,7 @@
       "category": "ai-video",
       "summary": "PixVerse generates video from text or images, offering camera control and character consistency.",
       "why_it_matters": "PixVerse provides more granular control over camera movements and character consistency than general text-to-video models like Luma Dream Machine. Use it when precise scene composition and consistent character appearance are critical for short-form narrative video.",
-      "last_verified": "2026-10-26",
+      "last_verified": "2026-12-09",
       "source": "curator:2026-10-26-1136",
       "added": "2026-10-26",
       "refined": "2026-10-26"
