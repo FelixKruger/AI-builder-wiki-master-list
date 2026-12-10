@@ -1236,11 +1236,12 @@
       "name": "OpenMontage",
       "url": "https://github.com/OpenMontageInc/OpenMontage",
       "category": "ai-video",
-      "summary": "An open-source, agentic video production system that includes pipelines, tools, and agent skills for comprehensive video generation.",
-      "why_it_matters": "It allows AI coding assistants to manage entire video production workflows, offering a more complete solution than typical text-to-video models.",
+      "summary": "An open-source agentic pipeline for programmatic video generation and editing workflows.",
+      "why_it_matters": "Pick this over Remotion when you need LLM agents to orchestrate the rendering pipeline rather than writing React components manually. It trades layout precision for multi-step agent autonomy.",
       "last_verified": "2026-11-21",
       "source": "curator:2026-06-18-0730",
-      "added": "2026-06-18"
+      "added": "2026-06-18",
+      "refined": "2026-12-10"
     },
     {
       "id": "codebase-memory-mcp",
