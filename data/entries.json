@@ -743,7 +743,7 @@
       "category": "inference-platforms",
       "summary": "Compiles AI models directly into custom silicon — model weights and parameters live on the chip, eliminating memory retrieval.",
       "why_it_matters": "Their ChatJimmy demo hits ~17K tokens/sec/user vs. ~1,800 on GPUs. Hardware bet that 'the model is the computer' — worth watching if inference cost dominates your stack.",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-12-10",
       "source": "human:felix",
       "added": "2026-05-11"
     },
@@ -1742,7 +1742,7 @@
       "category": "multi-agent-coding",
       "summary": "Cloudflare Computer is a TypeScript repository providing an environment for AI agents to interact with a simulated computer, enabling them to perceive, decide, and act.",
       "why_it_matters": "It offers a sandbox for developing and testing autonomous agents that require complex system interactions, facilitating the creation of more capable AI systems beyond typical API calls.",
-      "last_verified": "2026-10-28",
+      "last_verified": "2026-12-10",
       "source": "curator:2026-08-06-0809",
       "added": "2026-08-06"
     },
@@ -2155,7 +2155,7 @@
       "category": "voice-audio",
       "summary": "Tencent open-sourced Hy-SimulMT, a model for real-time Chinese-English simultaneous interpretation with translated text and speech output, including real-time voice cloning.",
       "why_it_matters": "This open-source model offers low-latency, high-quality simultaneous translation with voice cloning, making it valuable for applications requiring real-time, natural-sounding multilingual communication.",
-      "last_verified": "2026-10-28",
+      "last_verified": "2026-12-10",
       "source": "curator:2026-10-28-1142",
       "added": "2026-10-28"
     },
