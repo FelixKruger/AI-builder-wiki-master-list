@@ -1315,7 +1315,7 @@
       "category": "multi-agent-coding",
       "summary": "AgentVerse is an open-source framework designed for deploying multiple LLM-based agents in task-solving and simulation applications.",
       "why_it_matters": "It offers a structured approach for building and evaluating multi-agent systems, providing a comprehensive environment for complex AI workflows.",
-      "last_verified": "2026-10-28",
+      "last_verified": "2026-12-10",
       "source": "curator:2026-07-03-0841",
       "added": "2026-07-03"
     },
@@ -1326,7 +1326,7 @@
       "category": "evals",
       "summary": "Logfire is an AI observability platform from Pydantic, capturing LLM calls, agent runs, and tool invocations with detailed metrics.",
       "why_it_matters": "It provides comprehensive tracing and conversation panels for debugging, offering a unified platform to understand and improve LLM and agent application behavior.",
-      "last_verified": "2026-10-28",
+      "last_verified": "2026-12-10",
       "source": "curator:2026-07-03-0841",
       "added": "2026-07-03"
     },
@@ -2142,7 +2142,7 @@
       "category": "ai-3d",
       "summary": "Hi3D is an open-source model for generating high-resolution 3D geometry from images or text.",
       "why_it_matters": "Hi3D focuses on high-resolution 3D geometry generation. Its production validation makes it a reliable choice for workflows that require only geometry, unlike Tripo3D which provides a full asset pipeline including texturing and rigging.",
-      "last_verified": "2026-10-27",
+      "last_verified": "2026-12-10",
       "source": "curator:2026-10-27-1106",
       "added": "2026-10-27",
       "refined": "2026-10-27"
