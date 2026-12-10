@@ -1314,11 +1314,12 @@
       "name": "AgentVerse (OpenBMB)",
       "url": "https://github.com/OpenBMB/AgentVerse",
       "category": "multi-agent-coding",
-      "summary": "AgentVerse is an open-source framework designed for deploying multiple LLM-based agents in task-solving and simulation applications.",
-      "why_it_matters": "It offers a structured approach for building and evaluating multi-agent systems, providing a comprehensive environment for complex AI workflows.",
+      "summary": "OpenBMB framework for deploying collaborating LLM-based agents in task-solving and simulation environments.",
+      "why_it_matters": "Pick this over AutoGen if you need out-of-the-box simulation environments for multi-agent validation rather than raw conversational routing primitives.",
       "last_verified": "2026-12-10",
       "source": "curator:2026-07-03-0841",
-      "added": "2026-07-03"
+      "added": "2026-07-03",
+      "refined": "2026-12-10"
     },
     {
       "id": "pydantic-logfire",
