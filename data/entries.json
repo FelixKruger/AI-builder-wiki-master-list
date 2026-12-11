@@ -754,7 +754,7 @@
       "category": "ai-video",
       "summary": "HeyGen's open-source HTML-based video rendering framework with first-class AI agent support (Apache 2.0).",
       "why_it_matters": "Remotion needs React and a build step; HyperFrames lets an agent author videos as plain HTML. Better fit for LLM agents that already speak HTML fluently.",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-12-11",
       "source": "human:felix",
       "added": "2026-05-11"
     },
@@ -765,7 +765,7 @@
       "category": "ai-video",
       "summary": "React-based framework for creating videos programmatically using CSS, Canvas, SVG, and WebGL.",
       "why_it_matters": "This is the default choice for programmatic video generation when granular control and web development workflows are required. Unlike generative tools such as Luma Dream Machine or MoneyPrinterTurbo, Remotion allows developers to build video logic with React and integrate rendering into CI/CD pipelines.",
-      "last_verified": "2026-10-30",
+      "last_verified": "2026-12-11",
       "source": "human:felix",
       "added": "2026-05-11",
       "refined": "2026-10-10"
@@ -1339,7 +1339,7 @@
       "category": "agent-memory",
       "summary": "Hyper is a shared company brain that integrates internal information to enhance AI agents and automations by providing persistent, context-rich knowledge.",
       "why_it_matters": "It addresses the critical challenge of context loss for AI agents, allowing them to retain company-specific information across sessions and improve performance on long-horizon tasks.",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-12-11",
       "source": "curator:2026-07-04-0815",
       "added": "2026-07-04"
     },
