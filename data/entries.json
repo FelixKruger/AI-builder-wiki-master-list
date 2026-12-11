@@ -775,11 +775,12 @@
       "name": "Tripo3D",
       "url": "https://www.tripo3d.ai/",
       "category": "ai-3d",
-      "summary": "Text, image, or sketch to production-ready 3D assets — texturing, rigging, and animation in one workflow.",
-      "why_it_matters": "The all-in-one 3D generator for game, AR, and product pipelines. Beats single-feature competitors when you need riggable output, not just a mesh.",
+      "summary": "Commercial 3D asset generator providing text or image to mesh conversion with automated rigging and animation.",
+      "why_it_matters": "Pick this over open-source alternatives like Hunyuan3D-2 when you need a managed API that outputs rigged and animated assets directly, rather than raw geometry requiring manual pipeline integration.",
       "last_verified": "2026-12-11",
       "source": "human:felix",
-      "added": "2026-05-11"
+      "added": "2026-05-11",
+      "refined": "2026-12-11"
     },
     {
       "id": "hunyuan3d-2",
