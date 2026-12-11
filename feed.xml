@@ -5,7 +5,7 @@
 <link>https://felixkruger.github.io/ai-builder-wiki/</link>
 <atom:link href="https://felixkruger.github.io/ai-builder-wiki/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A daily-curated wiki of the tools, models, and patterns that AI power-users and builders actually reach for.</description>
-<lastBuildDate>Thu, 10 Dec 2026 21:27:41 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:22:17 +0000</lastBuildDate>
 
 <item>
   <title>Voiceflow</title>
@@ -52,7 +52,7 @@
   <link>https://felixkruger.github.io/ai-builder-wiki/#meta-muse-spark-1-3</link>
   <guid isPermaLink="false">meta-muse-spark-1-3-2026-10-12</guid>
   <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
-  <description><![CDATA[Meta Muse Spark 1.3 is a multimodal reasoning model from Meta, tuned for agentic workflows and coding, available through Meta Model API. — It offers advanced capabilities for multi-step tasks and tool use, establishing Meta as a new major provider in the hosted frontier model space.]]></description>
+  <description><![CDATA[Meta Model API provides hosted access to Meta's multimodal models optimized for agentic loops and code generation. — Pick this over the OpenAI API if you are already inside Meta's ecosystem or require open-weights parity served via managed infrastructure. Most teams will still default to Anthropic or OpenAI for production agent reliability.]]></description>
 </item>
 
 <item>

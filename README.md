@@ -59,7 +59,7 @@ If you ship products on top of LLMs and want a fast scan of what's in use right 
 
 - **[Spira Maxima](https://felixkruger.github.io/ai-builder-wiki/#spira-maxima)** — Spira Maxima is an AI social media agent that generates, schedules, and publishes short-form videos and images from scripts using viral templates. _(added 2026-10-18)_
 
-- **[Meta Muse Spark 1.3](https://felixkruger.github.io/ai-builder-wiki/#meta-muse-spark-1-3)** — Meta Muse Spark 1.3 is a multimodal reasoning model from Meta, tuned for agentic workflows and coding, available through Meta Model API. _(added 2026-10-12)_
+- **[Meta Muse Spark 1.3](https://felixkruger.github.io/ai-builder-wiki/#meta-muse-spark-1-3)** — Meta Model API provides hosted access to Meta's multimodal models optimized for agentic loops and code generation. _(added 2026-10-12)_
 
 - **[AnySearch AI](https://felixkruger.github.io/ai-builder-wiki/#anysearch-ai)** — AnySearch AI provides privacy-first search infrastructure for AI agents, offering structured access to high-quality information from diverse vertical domains beyond the public web. _(added 2026-10-11)_
 
