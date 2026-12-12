@@ -880,11 +880,12 @@
       "name": "Wan (Alibaba)",
       "url": "https://wan.video/",
       "category": "ai-video",
-      "summary": "Alibaba's creative AI platform — text-to-image, image-to-image, text-to-video, image-to-video, image editing in one suite.",
-      "why_it_matters": "Frequently featured by The AI Search for matching closed-model quality on video while remaining accessible. The Chinese answer to Sora and Runway.",
+      "summary": "Alibaba's multimodal suite for text-to-video, image-to-video, and image generation.",
+      "why_it_matters": "Pick this over Luma Dream Machine or PixVerse when you need open-weight access to foundational video generation models that match closed-model output quality.",
       "last_verified": "2026-11-10",
       "source": "human:felix+youtube:theAIsearch",
-      "added": "2026-05-11"
+      "added": "2026-05-11",
+      "refined": "2026-12-12"
     },
     {
       "id": "mem0",
